@@ -1,0 +1,2 @@
+# NOTE: Dockから開くとNixのPATHが通っていないことがあるのでフルパスで指定
+command = /Users/suzukishinnosuke/.nix-profile/bin/fish

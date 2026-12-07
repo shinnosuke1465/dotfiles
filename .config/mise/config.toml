@@ -1,0 +1,10 @@
+# プロジェクト毎に切替したい言語や、npmでグローバルインストールしたいパッケージはmiseで管理する
+[tools]
+node = "24"
+
+# npm packages
+"npm:@openai/codex" = "0.173.0"
+"npm:nodemon" = "3.1.14"
+
+[settings]
+npm.provenance = false
