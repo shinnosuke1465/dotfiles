@@ -24,8 +24,6 @@
       "com.apple.swipescrolldirection" = true;
       # 拡張子を全部表示
       AppleShowAllExtensions = true;
-      # ダークモード
-      AppleInterfaceStyle = "Dark";
       # 24時間表示
       AppleICUForce24HourTime = true;
       # サイドバーのアイコンの大きさ
@@ -41,7 +39,7 @@
       # タップでクリック
       Clicking = false;
       # 3本指でドラッグ
-      TrackpadThreeFingerDrag = true;
+      TrackpadThreeFingerDrag = false;
       # クリックの強さ
       FirstClickThreshold = 0;
     };
