@@ -30,6 +30,7 @@
       "ghostty"
       "libreoffice"
       "1password"
+      "1password-cli"
       "google-chrome"
       "slack"
       "notion"
