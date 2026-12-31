@@ -1,2 +1,70 @@
 # NOTE: Dockから開くとNixのPATHが通っていないことがあるのでフルパスで指定
 command = /Users/suzukishinnosuke/.nix-profile/bin/fish
+
+# =========================
+# Colors
+# =========================
+background = #0f1d2a
+foreground = #c5d0d0
+cursor-color = #5cb876
+cursor-text = #0f1d2a
+selection-background = #2c4a5e
+selection-foreground = #e4eeee
+
+palette = 0=#1b2b38
+palette = 1=#e0606a
+palette = 2=#6cc07e
+palette = 3=#d9b45c
+palette = 4=#5a96d2
+palette = 5=#c0649a
+palette = 6=#74d4cc
+palette = 7=#c5d0d0
+palette = 8=#6b7f8d
+palette = 9=#f07c84
+palette = 10=#8ce49a
+palette = 11=#ecca7a
+palette = 12=#8296e0
+palette = 13=#d884b4
+palette = 14=#96e6de
+palette = 15=#eef6f6
+
+# =========================
+# Window
+# =========================
+font-family = JetBrainsMono Nerd Font
+font-size = 13
+# NOTE: 透過の変更は再読み込みでは効かない（⌘Q で終了して開き直す）
+background-opacity = 0.85
+background-blur = 20
+
+# =========================
+# Show or hide windows
+# =========================
+keybind = global:opt+space=toggle_visibility
+
+# =========================
+# Pane splitting
+# =========================
+keybind = ctrl+shift+v=new_split:right
+keybind = ctrl+shift+h=new_split:down
+
+# =========================
+# Close pane
+# =========================
+keybind = ctrl+x=close_surface
+
+# =========================
+# Pane navigation
+# =========================
+keybind = ctrl+h=goto_split:left
+keybind = ctrl+j=goto_split:down
+keybind = ctrl+k=goto_split:up
+keybind = ctrl+l=goto_split:right
+
+# =========================
+# Resize panes
+# =========================
+keybind = ctrl+comma=resize_split:left,10
+keybind = ctrl+period=resize_split:right,10
+keybind = ctrl+semicolon=resize_split:down,10
+keybind = ctrl+apostrophe=resize_split:up,10
