@@ -47,6 +47,11 @@
       "karabiner-elements"
       "zoom"
       "logi-options+"
+      "alt-tab"
+      "runcat-neo"
+      "google-japanese-ime"
+      # NOTE: "orca" だけだとPlotlyの別アプリになる
+      "stablyai/orca/orca"
     ];
   };
 }
