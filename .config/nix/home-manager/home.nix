@@ -26,6 +26,7 @@ let
     direnv
     mise
     zoxide
+    starship
   ];
 
   # 開発ツール
