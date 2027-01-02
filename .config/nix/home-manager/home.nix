@@ -6,6 +6,7 @@ let
     gh
     lazygit
     delta
+    git-lfs
   ];
 
   # CLI/TUI系
