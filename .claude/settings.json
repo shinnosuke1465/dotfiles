@@ -97,10 +97,7 @@
     "ask": [],
     "defaultMode": "auto"
   },
-  "skipAutoPermissionPrompt": true,
-  "model": "opus",
-  "effortLevel": "high",
-  "alwaysThinkingEnabled": false,
+  "model": "claude-opus-5-6",
   "hooks": {
     "Notification": [
       {
@@ -120,7 +117,6 @@
     "padding": 1,
     "refreshInterval": 5
   },
-  "tui": "fullscreen",
   "enabledPlugins": {
     "document-skills@anthropic-agent-skills": true,
     "example-skills@anthropic-agent-skills": true
@@ -133,5 +129,14 @@
       }
     }
   },
-  "skipWorkflowUsageWarning": true
+  "alwaysThinkingEnabled": false,
+  "effortLevel": "high",
+  "tui": "fullscreen",
+  "skipWorkflowUsageWarning": true,
+  "skipAutoPermissionPrompt": true,
+  "voiceEnabled": true,
+  "voice": {
+    "enabled": true,
+    "mode": "hold"
+  }
 }
